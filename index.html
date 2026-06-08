@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Математика в экономике</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>MathEconomy</h1>
+
+        <ul>
+            <li><a href="#about">О олимпиаде</a></li>
+            <li><a href="#calculator">Калькулятор</a></li>
+            <li><a href="#quiz">Тест</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h2>Олимпиада «Математика в экономике»</h2>
+
+            <p>
+                Современная олимпиада для школьников,
+                объединяющая математику, аналитику и экономическое мышление.
+            </p>
+
+            <a href="#contact" class="btn">Принять участие</a>
+        </div>
+    </div>
+</header>
+
+<section class="timer-section">
+    <h2>До начала олимпиады осталось</h2>
+
+    <div id="timer"></div>
+</section>
+
+<section id="about" class="about">
+    <h2>О олимпиаде</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Цель</h3>
+            <p>
+                Развитие применения математических методов
+                в решении экономических задач.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Для кого</h3>
+            <p>
+                Для обучающихся 9 классов образовательных учреждений.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Навыки</h3>
+            <p>
+                Аналитика, логика, финансовая грамотность
+                и экономическое мышление.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="calculator" class="calculator-section">
+
+    <h2>Калькулятор вклада</h2>
+
+    <div class="calculator">
+
+        <input type="number" id="money" placeholder="Сумма вклада">
+
+        <input type="number" id="percent" placeholder="Процент">
+
+        <input type="number" id="years" placeholder="Количество лет">
+
+        <button onclick="calculateProfit()">Рассчитать</button>
+
+        <h3 id="result"></h3>
+
+    </div>
+</section>
+
+<section id="quiz" class="quiz-section">
+
+    <h2>Мини-тест</h2>
+
+    <div class="quiz">
+
+        <p>
+            Если товар стоил 1000₽ и подорожал на 20%,
+            сколько он стоит сейчас?
+        </p>
+
+        <button onclick="checkAnswer(1100)">1100 ₽</button>
+        <button onclick="checkAnswer(1200)">1200 ₽</button>
+        <button onclick="checkAnswer(1300)">1300 ₽</button>
+
+        <h3 id="quiz-result"></h3>
+
+    </div>
+
+</section>
+
+<section class="advantages">
+
+    <h2>Почему это интересно?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Финансы</h3>
+            <p>Научись рассчитывать прибыль и инвестиции.</p>
+        </div>
+
+        <div class="card">
+            <h3>Аналитика</h3>
+            <p>Развивай логическое и экономическое мышление.</p>
+        </div>
+
+        <div class="card">
+            <h3>Будущее</h3>
+            <p>Получай навыки востребованных профессий.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>Обратная связь</h2>
+
+    <form id="contact-form">
+
+        <input type="text" placeholder="Ваше имя" required>
+
+        <input type="email" placeholder="Email" required>
+
+        <textarea placeholder="Ваш вопрос"></textarea>
+
+        <button type="submit">Отправить</button>
+
+    </form>
+
+    <p id="form-message"></p>
+
+</section>
+
+<footer id="contacts-footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h3>Нижегородский экономико-технологический колледж</h3>
+            <p>📍 г. Арзамас, Нижегородской области, проспект Ленина, д. 200</p>
+            <p>📧 <a href="mailto:labcoop@yandex.ru">labcoop@yandex.ru</a></p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Оргкомитет олимпиады</h3>
+            <ul class="org-list">
+                <li><strong>Грачева Ольга Владимировна</strong> — <a href="tel:++78314771432"> +7 831 477-14-32</a></li>
+                <li><strong>Мельников Владимир Александрович</strong> — <a href="tel:+79047853491">+7 904 785-34-91</a></li>
+                <li><strong>Низаметдинова Татьяна Ильинична</strong> — <a href="tel:+79875304362">+7 987 530-43-62</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <p>Конкурс «Я — IT! Веб-разработка»</p>
+            <p class="small">© 2026 MathEconomy</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
